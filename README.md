@@ -1,53 +1,118 @@
-<h1 align="center">Hi 👋, I'm Srinivasulu 😎</h1>
 
+<h1 align="center">Hi 👋, I'm Srinivasulu C</h1>
 
-<h3 align="center">A passionate Developer from India</h3>
-<!-- 
-<table align="center">
-  <tr>
-    <td> Profile Views </td>
-    <td><img src="https://profile-counter.glitch.me/misraswarup45/count.svg" alt="vistor count" height="20" /></td>
-  </tr>
-</table> -->
+<h3 align="center">Java Backend Developer | Spring Boot | Microservices | DSA</h3>
 
-<img align="right" alt="Coding" width="300" src="https://www.techbabble.zone/content/images/2021/07/46207-programmer-1.gif">
+<p align="center">
+  Building scalable backend applications and solving real-world problems through code.
+</p>
 
----
-
-<!-- - 🔗 My Portfolio <a href="https://misraswarup45.netlify.app/">**MisraSwarup45**</a> -->
-
-- 💬 Ask me about **C/C++, DSA, Node.js, React.js**
-
-- 📫 How to reach me **srinivasulupolukanti@gmail.com**
-
-- ⚡ Fun fact **Searching My Name in Google**
-
-<!-- - 🔗 Links To Connect <a href="https://swarup-linklist.netlify.app/">**Links-MisraSwarup45**</a> -->
-
----
-
-### :handshake: Connect With Me:
-
-<p align="left">
-<a href="https://twitter.com/Seenu2654" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Seenu2654" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/srinivasulu-c-63a5161a9/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Seenu2654" height="30" width="40" /></a>
-<!-- <a href="https://instagram.com/misraswarup45" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="misraswarup45" height="30" width="40" /></a> -->
-<a href="https://leetcode.com/Srinivasulu2654/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="misraswarup45" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Java+Backend+Developer;Spring+Boot+%7C+Microservices;DSA+%7C+Low+Level+Design;Always+Learning+%26+Building&center=true&width=500&height=45">
 </p>
 
 ---
 
+## 👨‍💻 About Me
 
-### :computer: Technologies & Tools:
+- 💻 Software Development Engineer
+- ☕ Focused on **Java Backend Development**
+- 🚀 Working with **Java, Spring Boot and Microservices**
+- 🧩 Solved **500+ DSA problems** across LeetCode and GeeksforGeeks
+- 🏗️ Learning **Low-Level Design (LLD) and High-Level Design (HLD)**
+- 🗄️ Exploring databases, caching and distributed systems
+- 📚 Continuously improving my problem-solving and system design skills
+- 🎯 Passionate about building scalable, reliable and maintainable applications.
 
-[![My Skills](https://skillicons.dev/icons?i=c,cpp,html,css,js,react,nodejs,express,mongodb,vscode,git,github)](https://skillicons.dev)
+---
 
+## 🛠️ Tech Stack & Tools
+
+### Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven,gradle" />
+</p>
+
+### Databases & Caching
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,redis" />
+</p>
+
+### Messaging & DevOps
+<p>
+  <img src="https://skillicons.dev/icons?i=kafka,docker,jenkins,aws,git,github" />
+</p>
+
+### Development Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=idea,eclipse,postman,vscode" />
+</p>
+
+### Programming & Problem Solving
+<p>
+  <img src="https://skillicons.dev/icons?i=java,cpp" />
+</p>
 
 ---
 
-<!-- ### :fire: My Stats :
-[![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=MisraSwarup45&theme=dark&background=000000)](https://git.io/streak-stats)
+## 🚀 Projects
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MisraSwarup45&layout=compact&theme=vision-friendly-dark)](https://github.com/anuraghazra/github-readme-stats) -->
+### 1. Employee Management System
+- Developed RESTful CRUD APIs using Spring Boot.
+- Implemented JPA and Hibernate for database operations.
+- Integrated MySQL for persistent data storage.
+- Documented APIs using Swagger.
+
+### 2. Blog Application
+- Building backend REST APIs using Spring Boot.
+- Implementing JWT-based authentication and authorization.
+- Using DTOs for structured request and response handling.
+- Integrating Spring Data JPA and MySQL.
+
+### 3. IRCTC Ticket Booking Application
+- Developing a backend booking application using Spring Boot.
+- Implementing booking and payment-related workflows.
+- Working with MySQL, Docker and exception handling.
 
 ---
+
+## 🧠 Problem Solving
+
+<p align="center">
+  <a href="https://leetcode.com/Srinivasulu2654/">
+    <img src="https://leetcard.jacoblin.cool/Srinivasulu2654?theme=dark&font=Baloo&ext=heatmap" />
+  </a>
+</p>
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Srinivasulu2654&show_icons=true&theme=tokyonight" height="165" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Srinivasulu2654&theme=tokyonight" height="165" />
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/srinivasulu-c-63a5161a9/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" height="35" />
+  </a>
+  <a href="https://leetcode.com/Srinivasulu2654/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/leetcode.svg" height="35" width="35" />
+  </a>
+  <a href="https://twitter.com/Seenu2654" target="_blank">
+    <img src="https://skillicons.dev/icons?i=twitter" height="35" />
+  </a>
+</p>
+
+📫 **Email:** srinivasulupolukanti@gmail.com
+
+---
+
+<h3 align="center">"Consistency beats talent when talent doesn't work consistently."</h3>
+
+<p align="center">⭐ Thanks for visiting my profile! Let's connect and build something amazing.</p>
