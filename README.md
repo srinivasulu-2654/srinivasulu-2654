@@ -114,7 +114,9 @@
   </a>
 </p>
 
-📫 **Email:** srinivasulupolukanti@gmail.com
+📫 **Email:** sreenupolukanti@gmail.com
+
+📱 **Phone:** +91 7981976084
 
 ---
 
